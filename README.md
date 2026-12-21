@@ -15,6 +15,7 @@ Cloudy Multi 客户端默认已接入本插件源，打开「设置 › 插件 �
 | 酷狗音乐 | `kugou` | [ysq-06/cloudy-plugin-kugou](https://github.com/ysq-06/cloudy-plugin-kugou) |
 | 波点音乐 | `bodian` | [ysq-06/cloudy-plugin-bodian](https://github.com/ysq-06/cloudy-plugin-bodian) |
 | 飞牛音乐 | `fnos` | [ysq-06/cloudy-plugin-fnos](https://github.com/ysq-06/cloudy-plugin-fnos) |
+| 映幕 · Wallpaper Engine | `community.wallpaper-engine` | [ysq-06/cloudy-plugin-wallpaper-engine](https://github.com/ysq-06/cloudy-plugin-wallpaper-engine) |
 
 ## 给 Cloudy Multi 读取的索引地址
 

@@ -1,0 +1,7 @@
+{
+  "id": "community.wallpaper-engine",
+  "name": "映幕 · Wallpaper Engine",
+  "description": "用本机 Steam 工坊壁纸装点首页和播放页，支持 Video 与 scene.pkg 内嵌视频/高清底图原生播放。",
+  "author": "ysq-06",
+  "repo": "ysq-06/cloudy-plugin-wallpaper-engine"
+}

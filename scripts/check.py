@@ -73,18 +73,20 @@ def get(url, accept="application/vnd.github+json"):
 
 
 def plugin_json(archive):
-    """plugin.json and the names beside it, found as Cloudy's pluginRoot does."""
+    """plugin.json or manifest.json and the names beside it, found as Cloudy's pluginRoot does."""
     names = archive.namelist()
-    if "plugin.json" in names:
+    descriptor = next((d for d in ("plugin.json", "manifest.json") if d in names), None)
+    if descriptor is not None:
         root = ""
     else:
         folders = {n.split("/", 1)[0] for n in names if "/" in n and not n.startswith(".")}
         if len(folders) != 1:
             return None, None
         root = folders.pop() + "/"
-        if root + "plugin.json" not in names:
+        descriptor = next((d for d in ("plugin.json", "manifest.json") if root + d in names), None)
+        if descriptor is None:
             return None, None
-    return json.loads(archive.read(root + "plugin.json")), {n[len(root):] for n in names if n.startswith(root)}
+    return json.loads(archive.read(root + descriptor)), {n[len(root):] for n in names if n.startswith(root)}
 
 
 def release_problems(entry):
