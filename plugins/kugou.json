@@ -1,0 +1,7 @@
+{
+  "id": "kugou",
+  "name": "酷狗音乐",
+  "description": "Cloudy 兼容酷狗音乐音源插件：搜索、播放、歌词与登录状态查询。",
+  "author": "ysq-06",
+  "repo": "ysq-06/cloudy-plugin-kugou"
+}

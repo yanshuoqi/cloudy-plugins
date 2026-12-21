@@ -1,0 +1,7 @@
+{
+  "id": "fnos",
+  "name": "飞牛音乐",
+  "description": "Cloudy 兼容飞牛音乐 (fnOS Music) NAS 音源插件：连接私有音乐库播放。",
+  "author": "ysq-06",
+  "repo": "ysq-06/cloudy-plugin-fnos"
+}
