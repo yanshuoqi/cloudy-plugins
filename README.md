@@ -24,6 +24,16 @@ Cloudy Multi 客户端默认已接入本插件源，打开「设置 › 插件 �
 https://github.com/ysq-06/cloudy-plugins/releases/download/index/index.json
 ```
 
+### 国内 Gitee 镜像源
+
+无法稳定访问 GitHub 的用户可直接使用 Gitee 镜像源（客户端在 GitHub 源超时或失败时也会自动回退到此地址）：
+
+```text
+https://gitee.com/shuoqi628/cloudy-plugins/releases/download/index/index.json
+```
+
+镜像仓库：[shuoqi628/cloudy-plugins](https://gitee.com/shuoqi628/cloudy-plugins)
+
 ## 提交你的插件
 
 1. 在你的公开 GitHub 仓库中发布一个 Release。Release 附件放一个 `.zip`（最外层或唯一子文件夹内需包含 `plugin.json` 及其 `main` 指定的 JS 文件）；不放 zip 时会回退读取 Release 源码。
